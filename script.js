@@ -70,11 +70,11 @@ const makeShapes = () => {
     shape.clearRect(0,0,canvas.width,canvas.height); 
     shape.beginPath();
     const gradient = shape.createRadialGradient(
-        500, 500, 250,
+        500, 500, 350,
         500, 500, 500
     );
-    gradient.addColorStop(0, '#7241a7ff');
-    gradient.addColorStop(1, '#e65be4ff');
+    gradient.addColorStop(0, 'rgba(85, 170, 145, 0.8)');
+    gradient.addColorStop(1, 'rgba(187, 79, 245, 0.5)');
     shape.strokeStyle = gradient;
     shape.lineWidth = 15;
     switch (numKeys) {
