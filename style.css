@@ -1,0 +1,77 @@
+:root {
+    --diameter: 500px;
+    --radius: 250px;
+}
+
+.screen {
+    width: 100%;
+    height: 95vh;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.title {
+    font-size: 64px;
+    margin-bottom: 0;
+}
+
+.choice {
+    padding: 14px 16px;
+    font-size: 16px;
+    border-radius: 10%;
+    background: radial-gradient(ellipse, #ffffff 10%, #aaaaaa 40%, #666666 60%, #000000 90%);
+    cursor: pointer;
+}
+
+#dial-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#dialCanvas {
+    width: var(--diameter);
+    height: var(--diameter);
+    border-radius: 50%;
+    position: absolute;
+}
+#dial {
+    --border-size: 50px;
+    border: var(--border-size) solid black;
+    background-image: radial-gradient(
+        circle at center in hsl longer hue,
+        #dedede 20%,
+        #2e2e2e 50%,
+        #000000 75%
+        );
+    border-radius: 50%;
+    border-image-slice: 1;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*background: radial-gradient(circle, #737373 0%, #a3a3a3 50%, #dedede 100%);*/
+}
+#dial .key {
+    position: absolute;
+    border: 1px solid white;
+    border-radius: 50%;
+    color: white;
+    background-color: black;
+    inset: 0px;
+    text-align: center;
+    width: 40px;
+    height: 40px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 2;
+    padding: 0;
+    margin: 0;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Theory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="screen">
+        <h1 class="title">Scale Tool</h1>
+        <div class="choices">
+            <button class="choice 2">2 keys</button>
+            <button class="choice 3">3 keys</button>
+            <button class="choice 4">4 keys</button>
+        </div>
+        <div id="dial-container">
+            <canvas id="dialCanvas" width="1000" height="1000"></canvas>
+            <div id="dial">
+                <span style="--i: 1" class="key">F</span>
+                <span style="--i: 2" class="key">B♭</span>
+                <span style="--i: 3" class="key">E♭</span>
+                <span style="--i: 4" class="key">A♭</span>
+                <span style="--i: 5" class="key">D♭</span>
+                <span style="--i: 6" class="key"><sup>G♭</sup>/<sub>F♯</sub></span>
+                <span style="--i: 7" class="key">B</span>
+                <span style="--i: 8" class="key">E</span>
+                <span style="--i: 9" class="key">A</span>
+                <span style="--i: 10" class="key">D</span>
+                <span style="--i: 11" class="key">G</span>
+                <span style="--i: 12" class="key">C</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
